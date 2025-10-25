@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEA La Palmita</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+<style>
+body { font-family: 'Roboto', sans-serif; }
+h1,h2,h3 { font-family: 'Montserrat', sans-serif; }
+.error { color: #dc2626; font-size: 0.875rem; }
+</style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+<!-- Header -->
+<header class="bg-white shadow-md fixed w-full z-50">
+  <div class="container mx-auto flex justify-between items-center py-4 px-6">
+    <div class="text-2xl font-bold text-blue-900">CEA La Palmita</div>
+    <nav class="space-x-6 hidden md:flex">
+      <a href="#inicio" class="hover:text-yellow-500">Inicio</a>
+      <a href="#presentacion" class="hover:text-yellow-500">Presentación</a>
+      <a href="#novedades" class="hover:text-yellow-500">Novedades</a>
+      <a href="#contacto" class="hover:text-yellow-500">Contacto</a>
+    </nav>
+    <a href="#contacto" class="bg-yellow-500 text-white px-4 py-2 rounded-md hover:bg-yellow-400 transition">Inscribirse</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="inicio" class="relative h-screen flex items-center justify-center text-center text-white bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1596496057120-2a1ae0c6f20d?auto=format&fit=crop&w=1600&q=80');">
+  <div class="absolute inset-0 bg-blue-900 bg-opacity-60"></div>
+  <div class="relative z-10 max-w-2xl">
+    <h1 class="text-5xl md:text-6xl font-bold mb-4">CEA La Palmita</h1>
+    <p class="text-xl md:text-2xl mb-6">Formación profesional para estudiantes de 1° a 3° de liceo</p>
+    <div class="space-x-4">
+      <a href="#presentacion" class="bg-yellow-500 text-white px-6 py-3 rounded-md hover:bg-yellow-400 transition">Conocer CEA</a>
+      <a href="#contacto" class="border border-white px-6 py-3 rounded-md hover:bg-white hover:text-blue-900 transition">Inscribirse</a>
+    </div>
+  </div>
+</section>
+
+<!-- Presentación -->
+<section id="presentacion" class="py-20 bg-gray-100">
+  <div class="container mx-auto px-6 max-w-4xl">
+    <h2 class="text-4xl font-bold mb-6 text-blue-900 text-center">Presentación</h2>
+    <p class="mb-4">CEA La Palmita ofrece educación de nivel medio técnico, orientada a preparar a los estudiantes de 1° a 3° de liceo con habilidades prácticas y teóricas para el futuro.</p>
+    <p class="mb-4">Nuestro objetivo es formar estudiantes responsables, creativos y preparados para continuar estudios superiores o insertarse en el mundo laboral.</p>
+
+    <div class="grid md:grid-cols-2 gap-6 mt-10 text-center">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h3 class="font-bold mb-2">Administración</h3>
+        <p>Atención al público de Lunes a Viernes, de 09:00 a 18:00 hs.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h3 class="font-bold mb-2">Adscripción</h3>
+        <p>Gestión de alumnos y vínculos con la institución.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Novedades -->
+<section id="novedades" class="py-20 bg-gray-100">
+  <div class="container mx-auto px-6 max-w-5xl">
+    <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">Novedades</h2>
+    <div id="novedadesContainer" class="space-y-6"></div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="py-20 bg-white">
+  <div class="container mx-auto px-6 max-w-2xl">
+    <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">Contacto e Inscripción</h2>
+    <form id="contactForm" class="bg-gray-50 p-8 rounded-lg shadow-md space-y-6">
+      <div>
+        <label class="block mb-2 font-semibold" for="nombre">Nombre</label>
+        <input class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-900" type="text" id="nombre" placeholder="Tu nombre">
+        <p id="errorNombre" class="error hidden">Por favor ingresa tu nombre</p>
+      </div>
+      <div>
+        <label class="block mb-2 font-semibold" for="email">Email</label>
+        <input class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-900" type="email" id="email" placeholder="Tu email">
+        <p id="errorEmail" class="error hidden">Por favor ingresa un email válido</p>
+      </div>
+      <div>
+        <label class="block mb-2 font-semibold" for="mensaje">Mensaje</label>
+        <textarea class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-900" id="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+      </div>
+      <button type="submit" class="bg-blue-900 text-white px-6 py-3 rounded-md hover:bg-blue-800 transition w-full">Enviar</button>
+    </form>
+    <p id="successMsg" class="text-green-600 font-semibold mt-4 hidden">¡Formulario enviado correctamente!</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-blue-900 text-white py-8 mt-12">
+  <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+    <div class="text-xl font-bold mb-4 md:mb-0">CEA La Palmita</div>
+    <div class="flex space-x-6 mb-4 md:mb-0">
+      <a href="#" class="hover:text-yellow-500 transition">Facebook</a>
+      <a href="#" class="hover:text-yellow-500 transition">Instagram</a>
+      <a href="#" class="hover:text-yellow-500 transition">LinkedIn</a>
+    </div>
+    <p class="text-sm">&copy; 2025 CEA La Palmita. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- JS -->
+<script>
+const novedades = [
+  {fecha: "26/06/2025", titulo: "Cartografías sensibles", descripcion: "Intercambio abierto"},
+  {fecha: "25/06/2025", titulo: "Calendario de exámenes – Julio 2025", descripcion: "Descarga el calendario actualizado"},
+  {fecha: "10/04/2025", titulo: "Unidad de Extensión", descripcion: "Segunda edición del encuentro Mujeres que hacen caminos en Ciencia y Tecnología"},
+  {fecha: "28/02/2025", titulo: "Inicio de clases 2025", descripcion: "Primer día de clases de 1° a 3° de liceo"},
+];
+
+const contenedorNovedades = document.getElementById("novedadesContainer");
+novedades.forEach(n => {
+  const div = document.createElement("div");
+  div.className = "bg-white p-6 rounded-lg shadow hover:shadow-xl transition";
+  div.innerHTML = `<h3 class="font-bold mb-2">${n.titulo}</h3><p class="text-gray-700 mb-2">${n.descripcion}</p><span class="text-sm text-gray-400">${n.fecha}</span>`;
+  contenedorNovedades.appendChild(div);
+});
+
+// Formulario
+const form = document.getElementById('contactForm');
+const nombre = document.getElementById('nombre');
+const email = document.getElementById('email');
+const mensaje = document.getElementById('mensaje');
+const errorNombre = document.getElementById('errorNombre');
+const errorEmail = document.getElementById('errorEmail');
+const successMsg = document.getElementById('successMsg');
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  let valid = true;
+
+  if(nombre.value.trim() === '') { errorNombre.classList.remove('hidden'); valid=false;} else { errorNombre.classList.add('hidden');}
+  if(!email.value.includes('@') || email.value.trim() === '') { errorEmail.classList.remove('hidden'); valid=false;} else { errorEmail.classList.add('hidden');}
+
+  if(valid){ successMsg.classList.remove('hidden'); form.reset();} else { successMsg.classList.add('hidden');}
+});
+</script>
+
+</body>
+</html>
